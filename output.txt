@@ -1,0 +1,6 @@
+Sequence: NC_012920.1 Homo sapiens mitochondrion, complete genome
+Length: 16569
+GC content: 44.36%
+Composition: A=5124, T=4094, G=2169, C=5181
+Other characters: 1
+
